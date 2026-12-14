@@ -1,34 +1,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <img src="assets/banner.svg" alt="Taha Kuzgun. Game engine and game developer." width="100%">
+  <img src="assets/banner.svg" alt="Taha Kuzgun" width="100%">
 </picture>
 
-I’m Taha Kuzgun, a game developer in Türkiye.
-I build game technology and the games made with it.
+I build software across many fields. Right now most of my time goes into **Raven**, a Rust game engine and editor built on Bevy.
 
-## Building
-
-### Raven Studio
+## Raven Studio
 
 A Rust game engine and editor built on Bevy 0.20. **Coming soon.**
 
-![Raven Studio scene showcasing baked lighting and detailed interior rendering](assets/raven-hero.webp)
+- An AI panel that edits the scene through the editor's own controls, the same way a person does.
+- Lighting bake, animation timeline, terrain tools and play-in-editor.
 
-- An AI panel that edits through the editor’s accessibility IDs, the same way a person operates it.
-- Lighting bake, animation timeline, terrain tools, and play-in-editor.
-- **Blind War** is in development on Raven.
+## Open source
 
-### Open source
+- [bevyengine/bevy#26995](https://github.com/bevyengine/bevy/pull/26995): skip SSR ray marching for pixels with zero fade (fixes [#26970](https://github.com/bevyengine/bevy/issues/26970)).
+- [bevyengine/bevy#26971](https://github.com/bevyengine/bevy/issues/26971): shadow views run the whole `Core3d` schedule; measurements and a fix in progress.
+- [YhdeDevelopmentOrganization/yhde#9](https://github.com/YhdeDevelopmentOrganization/yhde/pull/9): power-loss safe sync catch-up and scene name fixes, merged in 0.6.9.
 
-- [Bevy #26970](https://github.com/bevyengine/bevy/issues/26970) · SSR skips ray-marching pixels whose fade is zero. PR open: [#26995](https://github.com/bevyengine/bevy/pull/26995).
-- [Bevy #26971](https://github.com/bevyengine/bevy/issues/26971) · Shadow views run the full `Core3d` schedule. A single-threaded executor measured 170–177 FPS to 203–210 FPS in the shadow-on scene. PR in progress.
-- [Yhde #9](https://github.com/YhdeDevelopmentOrganization/yhde/pull/9) · Power-loss-safe sync catch-up and scene-name reliability fixes, merged upstream.
+## Tools
 
-### Tools
-
-[![Rust, Bevy, Blender, TypeScript, Python and Lua](https://skillicons.dev/icons?i=rust,bevy,blender,ts,py,lua&perline=6)](https://skillicons.dev)
-
-WGSL · Luau · Roblox
-
-Contact: [GitHub](https://github.com/tahakuzgun)
-
+[![Tools](https://skillicons.dev/icons?i=rust,blender,ts,python,lua)](https://skillicons.dev)
