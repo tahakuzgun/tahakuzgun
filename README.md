@@ -3,7 +3,7 @@
   <img src="assets/banner.svg" alt="Taha Kuzgun" width="100%">
 </picture>
 
-I build software across many fields. Right now most of my time goes into **Raven**, a Rust game engine and editor built on Bevy.
+I build software across many fields, AI-first. Right now most of my time goes into **Raven**, a Rust game engine and editor built on Bevy.
 
 ## Raven Studio
 
