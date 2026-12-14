@@ -4,12 +4,11 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=AI-native+builder;Building+Raven+Engine+%E2%80%94+free%2C+fast%2C+beautiful;Raven+Video+Editor+%E2%80%94+GPU+renders+in+seconds;Agents+do+the+heavy+lifting%2C+I+set+the+bar;Building+the+future+together+with+AI" alt="AI-native builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=AI-native+builder;Raven+Engine+%E2%80%94+free%2C+fast%2C+beautiful;Raven+Video+Editor+%E2%80%94+GPU+rendering;Performance-first+software" alt="AI-native builder" />
 </p>
 
-I build software across many fields: engines, video, web, tools and more. I work **AI-first**: agents do the heavy lifting, I set the direction and the quality bar. Building the future together with AI.
+I build software across many fields: game engines, video tooling, web and developer tools. My work centres on performance, clean architecture and AI-assisted workflows.
 
-<sub>🇹🇷 Birçok alanda yazılım geliştiriyorum: oyun motorları, video, web, araçlar ve daha fazlası. İşe yapay zekâyla başlıyorum; ağır işi ajanlar yapıyor, yönü ve kalite çıtasını ben belirliyorum. Geleceği yapay zekâyla birlikte kuruyoruz.</sub>
 
 ## What I'm building
 
