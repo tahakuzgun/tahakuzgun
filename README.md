@@ -28,10 +28,10 @@ Rust · Bevy · wgpu · **Coming soon**
 
 <img src="assets/raven-video-icon.png" width="56" align="left" alt="Raven Video Editor icon">
 
-### Raven Video Editor · v0.1
+### Raven Video Editor · v0.4
 A GPU video editor and 2D scene studio. Instead of rendering frame by frame in a browser, it draws on the graphics card and encodes straight to MP4. Built to be driven by AI: a compact command language and an MCP server let an agent edit a whole video in a few lines.
 
-Rust · wgpu · MCP · **[v0.1.0 on GitHub →](https://github.com/tahakuzgun/raven-video-editor)**
+Rust · wgpu · MCP · **[v0.4.0 on GitHub →](https://github.com/tahakuzgun/raven-video-editor)**
 
 </td>
 </tr>
