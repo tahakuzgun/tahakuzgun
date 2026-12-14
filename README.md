@@ -3,14 +3,15 @@
   <img src="assets/banner.svg" alt="Taha Kuzgun" width="100%">
 </picture>
 
-I build software across many fields, AI-first. Right now most of my time goes into **Raven**, a Rust game engine and editor built on Bevy.
+I build software across many fields: engines, web, tools and more. I work AI-first: agents do the heavy lifting, I set the direction and the quality bar. Building the future together with AI.
 
-## Raven Studio
+<sub>Türkçe: Birçok alanda yazılım geliştiriyorum: oyun motorları, web, araçlar ve daha fazlası. İşe yapay zekâyla başlıyorum: ağır işi ajanlar yapıyor, yönü ve kalite çıtasını ben belirliyorum. Geleceği yapay zekâyla birlikte kuruyoruz.</sub>
 
-A Rust game engine and editor built on Bevy 0.20. **Coming soon.**
+## Raven Engine · v0.1
 
-- An AI panel that edits the scene through the editor's own controls, the same way a person does.
-- Lighting bake, animation timeline, terrain tools and play-in-editor.
+A free game engine and editor for shipping great-looking games on modest hardware. The goal: image quality in the spirit of Unreal at a higher frame rate, with low RAM, CPU and GPU use. Its AI works inside the editor itself, so it spends less context and gets more done per request. The rendering tricks big studios use to look expensive while running cheap are built in, not left to you. **Coming soon.**
+
+<sub>Türkçe: Mütevazı donanımda harika görünen oyunlar çıkarmak için ücretsiz bir oyun motoru ve editör. Hedef: Unreal ruhunda görüntü kalitesi, daha yüksek FPS, düşük RAM, CPU ve GPU tüketimi. Yapay zekâsı editörün içinden çalışır; daha az bağlam harcar, istek başına daha çok iş çıkarır. Büyük stüdyoların ucuza pahalı görünme hileleri hazır gelir. **Yakında.**</sub>
 
 ## Open source
 
@@ -20,4 +21,4 @@ A Rust game engine and editor built on Bevy 0.20. **Coming soon.**
 
 ## Tools
 
-[![Tools](https://skillicons.dev/icons?i=rust,blender,ts,python,lua)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=rust,ts,js,python,lua,blender)](https://skillicons.dev)
