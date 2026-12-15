@@ -21,7 +21,7 @@ I build software across many fields: game engines, video tooling, web and develo
 ### Raven Engine · v0.1
 A **free** game engine and editor for shipping great-looking games on modest PCs. Image quality in the spirit of Unreal at a higher frame rate, with low RAM, CPU and GPU use. The rendering tricks studios use to look expensive while running cheap come built in. Its AI works **inside the editor**, spending less context and doing more per request.
 
-Rust · Bevy · wgpu · **[v0.1.0 on GitHub →](https://github.com/tahakuzgun/raven-engine)** · 158 vs 113 FPS against Unreal 5.9
+Rust · Bevy · wgpu · **Not released yet, planned** · 158 vs 113 FPS against Unreal 5.9
 
 </td>
 <td width="50%" valign="top">
@@ -37,7 +37,7 @@ Rust · wgpu · MCP · **[v0.4.0 on GitHub →](https://github.com/tahakuzgun/ra
 </tr>
 </table>
 
-<p align="center"><img src="assets/raven-studio-editor.jpg" width="100%" alt="Raven Studio editor"><br><sub>Raven Studio, the Raven Engine editor (v0.1 preview)</sub></p>
+<p align="center"><img src="assets/raven-studio-editor.jpg" width="100%" alt="Raven Studio editor"><br><sub>Raven Studio, the Raven Engine editor (in development)</sub></p>
 
 ## Open source
 
