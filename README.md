@@ -21,7 +21,7 @@ I build software across many fields: game engines, video tooling, web and develo
 ### Raven Engine · v0.1
 A **free** game engine and editor for shipping great-looking games on modest PCs. Image quality in the spirit of Unreal at a higher frame rate, with low RAM, CPU and GPU use. The rendering tricks studios use to look expensive while running cheap come built in. Its AI works **inside the editor**, spending less context and doing more per request.
 
-Rust · Bevy · wgpu · **Coming soon**
+Rust · Bevy · wgpu · **[v0.1.0 on GitHub →](https://github.com/tahakuzgun/raven-engine)** · 158 vs 113 FPS against Unreal 5.9
 
 </td>
 <td width="50%" valign="top">
@@ -41,7 +41,7 @@ Rust · wgpu · MCP · **[v0.4.0 on GitHub →](https://github.com/tahakuzgun/ra
 
 ## Open source
 
-- [bevyengine/bevy#26995](https://github.com/bevyengine/bevy/pull/26995): skip SSR ray marching for pixels with zero fade (fixes [#26970](https://github.com/bevyengine/bevy/issues/26970)).
+- [bevyengine/bevy#26995](https://github.com/bevyengine/bevy/pull/26995): skip SSR ray marching for pixels with zero fade (fixes [#26970](https://github.com/bevyengine/bevy/issues/26970)). **Merged.**
 - [bevyengine/bevy#26971](https://github.com/bevyengine/bevy/issues/26971): shadow views run the whole `Core3d` schedule; measurements and a fix in progress.
 - [YhdeDevelopmentOrganization/yhde#9](https://github.com/YhdeDevelopmentOrganization/yhde/pull/9): power-loss safe sync catch-up and scene name fixes, merged in 0.6.9.
 
