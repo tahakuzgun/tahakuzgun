@@ -4,10 +4,10 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=AI-native+builder;Raven+Engine+%E2%80%94+free%2C+fast%2C+beautiful;Raven+Video+Editor+%E2%80%94+GPU+rendering;Performance-first+software" alt="AI-native builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=AI-native+builder;Raven+Engine%3A+free%2C+fast%2C+beautiful;Raven%3A+video%2C+audio+and+more+in+one+app;Performance-first+software" alt="AI-native builder" />
 </p>
 
-I build software across many fields: game engines, video tooling, web and developer tools. My work centres on performance, clean architecture and AI-assisted workflows.
+I build software across many fields: game engines, media tools, web and developer tools. My work centres on performance, clean architecture and AI-assisted workflows.
 
 
 ## What I'm building
@@ -26,12 +26,12 @@ Rust · Bevy · wgpu · **Not released yet, planned** · 158 vs 113 FPS against 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/raven-video-icon.png" width="56" align="left" alt="Raven Video Editor icon">
+<img src="assets/raven-video-icon.png" width="56" align="left" alt="Raven icon">
 
-### Raven Video Editor · v0.4
-A GPU video editor and 2D scene studio. Instead of rendering frame by frame in a browser, it draws on the graphics card and encodes straight to MP4. Built to be driven by AI: a compact command language and an MCP server let an agent edit a whole video in a few lines.
+### Raven · v0.5
+One desktop app for my everyday media work. It has a GPU video editor with a timeline, keyframes, transitions and effects. Next to it are an audio editor, a downloader for video and audio links, image compression and conversion, and a disk space map. A tab loads only when you open it and frees its memory when you leave. Every tool is reachable over MCP, so an AI agent can run any of them.
 
-Rust · wgpu · MCP · **[v0.4.0 on GitHub →](https://github.com/tahakuzgun/raven-video-editor)**
+Rust · wgpu · MCP · **[v0.5.0 on GitHub →](https://github.com/tahakuzgun/raven-video-editor)**
 
 </td>
 </tr>
