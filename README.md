@@ -31,7 +31,7 @@ Rust · Bevy · wgpu · **Not released yet, planned** · 158 vs 113 FPS against 
 ### Raven · v0.5
 One desktop app for my everyday media work. It has a GPU video editor with a timeline, keyframes, transitions and effects. Next to it are an audio editor, a downloader for video and audio links, image compression and conversion, and a disk space map. A tab loads only when you open it and frees its memory when you leave. Every tool is reachable over MCP, so an AI agent can run any of them.
 
-Rust · wgpu · MCP · **[v0.5.0 on GitHub →](https://github.com/tahakuzgun/raven-video-editor)**
+Rust · wgpu · MCP · **[v0.5.0 on GitHub →](https://github.com/tahakuzgun/raven)**
 
 </td>
 </tr>
