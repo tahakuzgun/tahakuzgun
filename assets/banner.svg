@@ -9,7 +9,7 @@
   <text x="290" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#f4f6f8">Taha Kuzgun</text>
   <text x="292" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="5" fill="#9aa4b2">AI-NATIVE BUILDER</text>
   <line x1="292" y1="196" x2="1110" y2="196" stroke="#232a33" stroke-width="1.5"/>
-  <text x="292" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#5f6a78">RUST · BEVY · RAVEN STUDIO</text>
+  <text x="292" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#5f6a78">RUST · RAVUST · RAVEN ENGINE</text>
 </svg>
 
 
