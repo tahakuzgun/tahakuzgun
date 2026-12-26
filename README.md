@@ -15,18 +15,18 @@ I build software across many fields: game engines, media tools, web and develope
 
 **Rust builds on Windows with less waiting.** You change one line, and cargo compiles and links far more than that line. Ravust compiles only what changed and reuses the rest. You keep typing `cargo build`.
 
-<p align="center"><img src="assets/ravust-race.gif" width="100%" alt="Building a project in a second folder: nushell takes 2.1 minutes with cargo and 19.9 seconds with Ravust. Raven Engine takes 10.3 minutes with cargo and 17.7 seconds with Ravust."></p>
+<p align="center"><a href="https://github.com/tahakuzgun/ravust"><img src="assets/ravust-race.gif" width="100%" alt="Building a project in a second folder: nushell takes 2.1 minutes with cargo and 20 seconds with Ravust. Raven Engine takes 10.3 minutes with cargo and 17.7 seconds with Ravust."></a></p>
 
 | | cargo | with Ravust | |
 |:--|--:|--:|--:|
 | One changed line in a small Bevy game | 11.3 seconds | 2.3 seconds | **4.9× faster** |
-| nushell in a second folder | 2.1 minutes | 19.9 seconds | **6.3× faster** |
+| nushell in a second folder | 2.1 minutes | 20 seconds | **6.3× faster** |
 | Raven Engine, 594 crates, in a second folder | 10.3 minutes | 17.7 seconds | **35× faster** |
 | Build folder of the Bevy game | 16.4 GB | 3.6 GB | **78% smaller** |
 
-The very first build doesn't get faster. The whole table, with seven projects and the rows Ravust doesn't win, comes with the first release.
+The very first build doesn't get faster. The whole table, with seven projects and the rows Ravust doesn't win, is on the project page.
 
-Rust · Windows · MIT or Apache-2.0 · **first release coming soon**
+Rust · Windows · MIT or Apache-2.0 · **[Ravust on GitHub →](https://github.com/tahakuzgun/ravust)**
 
 ## Raven Engine · v0.2
 
